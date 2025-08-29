@@ -1,0 +1,104 @@
+/* Global */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Arial, sans-serif; color: #111; }
+.app { max-width: 1100px; margin: 0 auto; padding-bottom: 40px; }
+
+/* Header Title */
+.app-header { padding: 24px 16px 8px; text-align: center; }
+.title { margin: 0; font-size: 56px; font-weight: 800; color: #000; line-height: 1; }
+.plant-icon { margin-left: 10px; }
+
+/* Sections */
+.section-title { margin: 0 0 10px 0; font-size: 20px; font-weight: 700; }
+
+/* New Plant container (light green) */
+.new-plant {
+  background: #dff4e3;
+  margin: 8px 16px 16px;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #cfead4;
+}
+
+/* Form layout */
+.plant-form {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 0.6fr auto;
+  gap: 10px;
+}
+.plant-form input {
+  padding: 10px 12px;
+  border: 1px solid #bcd4bf;
+  border-radius: 8px;
+  font-size: 14px;
+  background: #fff;
+}
+.add-btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 10px;
+  background: #2e7d32;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+.add-btn:hover { filter: brightness(0.95); }
+
+/* Search section */
+.search-section { margin: 0 16px 16px; }
+.search-input {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* Plant grid */
+.plant-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 16px;
+}
+
+/* Plant card */
+.plant-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 12px;
+  text-align: center;
+  background: #fff;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.03);
+}
+.plant-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+.plant-name { margin: 10px 0 6px; font-size: 16px; font-weight: 800; }
+.plant-price { margin: 0 0 10px; }
+
+/* Stock labels */
+.stock-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 13px;
+  border: 0;
+  cursor: pointer;
+}
+.stock-badge.in { background: #2e7d32; color: #fff; }
+.stock-badge.out { background: #cfcfcf; color: #111; }
+
+/* Responsive */
+@media (max-width: 1000px) { .plant-list { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 760px) {
+  .plant-list { grid-template-columns: repeat(2, 1fr); }
+  .plant-form { grid-template-columns: 1fr; }
+  .add-btn { width: 100%; }
+}

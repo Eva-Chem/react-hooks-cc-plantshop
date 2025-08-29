@@ -1,0 +1,35 @@
+{
+  "plants": [
+    {
+      "id": 1,
+      "name": "Aloe Vera",
+      "price": 12,
+      "image": "https://example.com/aloe.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Snake Plant",
+      "price": 18,
+      "image": "https://example.com/snake.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Monstera",
+      "price": 25,
+      "image": "https://example.com/monstera.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Peace Lily",
+      "price": 20,
+      "image": "https://example.com/peacelily.jpg"
+    },
+    {
+      "id": "1539",
+      "name": "Red Rose",
+      "image": "https://static.vecteezy.com/system/resources/previews/050/819/242/large_2x/romantic-blooms-red-rose-background-free-photo.jpg",
+      "price": 50,
+      "inStock": true
+    }
+  ]
+}
